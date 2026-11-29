@@ -1,0 +1,134 @@
+{
+  "collections": [
+    {
+      "id": 368811081882,
+      "title": "Bamboo & Wooden Products",
+      "handle": "bamboo-wooden-products",
+      "description": "<p>Explore sustainable bamboo and wooden products designed for everyday use, combining natural materials with simple and eco-friendly living.</p>",
+      "published_at": "2026-09-18T14:27:34+05:30",
+      "updated_at": "2026-09-18T14:50:08+05:30",
+      "image": {
+        "id": 1650295472282,
+        "created_at": "2026-09-18T14:50:07+05:30",
+        "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/collections/Bamboo_Wooden_Products.png?v=1789723208",
+        "alt": null
+      },
+      "products_count": 0
+    },
+    {
+      "id": 368811147418,
+      "title": "Eco-Friendly Packaging",
+      "handle": "eco-friendly-packaging",
+      "description": "<p>Discover sustainable packaging solutions made with eco-friendly materials for safer, smarter and more responsible everyday packaging.</p>",
+      "published_at": "2026-09-18T14:29:43+05:30",
+      "updated_at": "2026-09-18T14:44:48+05:30",
+      "image": {
+        "id": 1650295406746,
+        "created_at": "2026-09-18T14:44:47+05:30",
+        "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/collections/Eco-Friendly_Packaging.png?v=1789722888",
+        "alt": null
+      },
+      "products_count": 0
+    },
+    {
+      "id": 367129690266,
+      "title": "Home page",
+      "handle": "frontpage",
+      "description": null,
+      "published_at": "2026-08-25T15:14:03+05:30",
+      "updated_at": "2026-08-25T23:48:59+05:30",
+      "image": null,
+      "products_count": 1
+    },
+    {
+      "id": 368817897626,
+      "title": "Natural Essential Oils",
+      "handle": "natural-essential-oils",
+      "description": "<p>Elevate your daily routine with our pure Natural Essential Oils. Carefully extracted from botanicals to support relaxation, natural skin care, and overall well-being.</p>",
+      "published_at": "2026-09-18T16:46:54+05:30",
+      "updated_at": "2026-09-18T16:46:54+05:30",
+      "image": {
+        "id": 1650295996570,
+        "created_at": "2026-09-18T16:46:53+05:30",
+        "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/collections/Natural_Essential_Oils.png?v=1789730213",
+        "alt": ""
+      },
+      "products_count": 0
+    },
+    {
+      "id": 368535371930,
+      "title": "Natural Face Packs",
+      "handle": "face-care",
+      "description": "<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div dir=\"auto\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<p class=\"PDq2pG_selectionAnchorContainer\"><strong>Discover the goodness of nature with our Natural Face Packs, made with carefully selected herbal ingredients for a simple, refreshing, and natural skincare routine. 🌿✨</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"z-0 flex min-h-[46px] justify-start\"><br></div>\n<div class=\"pointer-events-none -mb-px h-px w-full opacity-0\"><br></div>",
+      "published_at": "2026-09-14T11:55:25+05:30",
+      "updated_at": "2026-09-18T13:55:15+05:30",
+      "image": {
+        "id": 1650262835354,
+        "created_at": "2026-09-14T12:21:58+05:30",
+        "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/collections/ChatGPT_Image_Sep_14_2026_11_54_53_AM_b6798a8e-5583-4aa9-9418-9315e18a5ad5.png?v=1789719915",
+        "alt": null
+      },
+      "products_count": 5
+    },
+    {
+      "id": 368535568538,
+      "title": "Natural Hair Packs",
+      "handle": "natural-hair-packs",
+      "description": "<p>Give your hair the goodness of nature with our Natural Hair Packs, made with carefully selected herbal ingredients for a simple, nourishing, and natural hair care routine. 🌿✨</p>",
+      "published_at": "2026-09-14T12:00:17+05:30",
+      "updated_at": "2026-09-14T12:21:38+05:30",
+      "image": {
+        "id": 1650262802586,
+        "created_at": "2026-09-14T12:20:55+05:30",
+        "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/collections/ChatGPT_Image_Sep_14_2026_11_54_53_AM.png?v=1789368698",
+        "alt": null
+      },
+      "products_count": 3
+    },
+    {
+      "id": 368811016346,
+      "title": "Natural Oral Care",
+      "handle": "natural-oral-care",
+      "description": "<p>Discover eco-friendly oral care essentials made with bamboo and natural materials for a simple, sustainable everyday routine.</p>",
+      "published_at": "2026-09-18T14:25:30+05:30",
+      "updated_at": "2026-09-18T14:38:42+05:30",
+      "image": {
+        "id": 1650295275674,
+        "created_at": "2026-09-18T14:38:41+05:30",
+        "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/collections/Natural_Oral_Care.png?v=1789722522",
+        "alt": null
+      },
+      "products_count": 0
+    },
+    {
+      "id": 368806822042,
+      "title": "Natural Soaps",
+      "handle": "natural-soaps",
+      "description": "<p>Discover our collection of natural soaps made with thoughtfully selected ingredients for a simple, refreshing and nature-inspired daily cleansing routine.</p>",
+      "published_at": "2026-09-18T12:31:25+05:30",
+      "updated_at": "2026-09-18T12:31:25+05:30",
+      "image": {
+        "id": 1650294456474,
+        "created_at": "2026-09-18T12:31:24+05:30",
+        "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/collections/ChatGPT_Image_Sep_18_2026_12_30_33_PM.png?v=1789714884",
+        "alt": ""
+      },
+      "products_count": 0
+    },
+    {
+      "id": 368811278490,
+      "title": "Sustainable Home Essentials",
+      "handle": "sustainable-home-essentials",
+      "description": "<p>Explore eco-friendly home essentials made with natural and sustainable materials for a cleaner, greener and more conscious everyday lifestyle.</p>",
+      "published_at": "2026-09-18T14:32:09+05:30",
+      "updated_at": "2026-09-18T14:41:56+05:30",
+      "image": {
+        "id": 1650295373978,
+        "created_at": "2026-09-18T14:41:55+05:30",
+        "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/collections/Sustainable_Home_Essentials.png?v=1789722716",
+        "alt": null
+      },
+      "products_count": 0
+    }
+  ]
+}

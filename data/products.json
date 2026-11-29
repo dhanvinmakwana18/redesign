@@ -1,0 +1,771 @@
+{
+  "products": [
+    {
+      "id": 9153035698330,
+      "title": "Natural Sandalwood Face Pack – Herbal Skin Care",
+      "handle": "natural-sandalwood-face-pack-herbal-skin-care",
+      "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\"><strong>🌿 Natural Sandalwood Face Pack</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p>Discover the traditional goodness of <strong>Sandalwood</strong> in a convenient natural powder. Perfect for adding a simple, refreshing and herbal touch to your everyday skincare routine.</p>\n<p><strong>✨ Product Highlights</strong></p>\n<ul>\n<li>🌿 Natural Sandalwood powder</li>\n<li>💚 Ideal for natural skincare</li>\n<li>✨ Helps cleanse and refresh the skin</li>\n<li>🌸 Perfect for DIY face packs</li>\n<li>🌱 Easy to mix and apply</li>\n<li>💧 Leaves skin feeling fresh and smooth</li>\n</ul>\n<p><strong>🥣 How to Use</strong><br>Take the required amount of Sandalwood powder and mix with water, rose water, aloe vera gel or your preferred natural ingredient to make a smooth paste. Apply evenly to the face, leave for the recommended time, then rinse gently with water.</p>",
+      "published_at": "2026-09-14T11:25:05+05:30",
+      "created_at": "2026-09-14T11:25:04+05:30",
+      "updated_at": "2026-11-27T23:01:47+05:30",
+      "vendor": "EcoSathi",
+      "product_type": "",
+      "tags": [
+        "EcoSathi",
+        "Face Care",
+        "Face Powder",
+        "Herbal Face Pack",
+        "Herbal Powder",
+        "Herbal Skin Care",
+        "Natural Beauty",
+        "Natural Face Pack",
+        "Natural Skin Care",
+        "Sandalwood",
+        "Sandalwood Face Pack",
+        "Sandalwood Powder",
+        "Skincare"
+      ],
+      "variants": [
+        {
+          "id": 49223148273818,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "280.00",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9153035698330,
+          "created_at": "2026-09-14T11:25:04+05:30",
+          "updated_at": "2026-11-27T23:01:47+05:30"
+        }
+      ],
+      "images": [
+        {
+          "id": 50175970017434,
+          "created_at": "2026-09-14T17:21:29+05:30",
+          "position": 1,
+          "updated_at": "2026-09-14T17:21:31+05:30",
+          "product_id": 9153035698330,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Sandal_wood_Powder_1.png?v=1789386691",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971623066,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 2,
+          "updated_at": "2026-09-14T17:21:35+05:30",
+          "product_id": 9153035698330,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Sandal_wood_Powder_2.png?v=1789386695",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971688602,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 3,
+          "updated_at": "2026-09-14T17:21:35+05:30",
+          "product_id": 9153035698330,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Sandal_wood_Powder_3.png?v=1789386695",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971098778,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 4,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9153035698330,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Sandal_wood_Powder_4.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9153030815898,
+      "title": "Natural Multani Mitti Face Pack – Herbal Skin Care",
+      "handle": "natural-multani-mitti-face-pack-herbal-skin-care",
+      "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\"><strong>🌿 Natural Multani Mitti Face Pack</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p>Experience the traditional goodness of <strong>Multani Mitti</strong> with our natural face pack. A simple addition to your skincare routine, ideal for cleansing and refreshing the skin.</p>\n<p><strong>✨ Product Highlights</strong></p>\n<ul>\n<li>🌿 Pure and natural Multani Mitti</li>\n<li>💚 Ideal for natural skincare</li>\n<li>✨ Helps cleanse and refresh the skin</li>\n<li>🌱 Suitable for DIY face packs</li>\n<li>🌸 Easy to mix and apply</li>\n<li>💧 Leaves skin feeling fresh and clean</li>\n</ul>\n<p><strong>🥣 How to Use</strong><br>Take the required amount of Multani Mitti powder and mix with water, rose water, aloe vera gel or another preferred natural ingredient to make a smooth paste. Apply evenly to the face, leave for the recommended time, then rinse gently with water.</p>",
+      "published_at": "2026-09-14T11:22:07+05:30",
+      "created_at": "2026-09-14T11:22:05+05:30",
+      "updated_at": "2026-11-27T23:01:47+05:30",
+      "vendor": "EcoSathi",
+      "product_type": "",
+      "tags": [
+        "Clay Face Pack",
+        "EcoSathi",
+        "Face Care",
+        "Herbal Face Pack",
+        "Herbal Powder",
+        "Herbal Skin Care",
+        "Multani Mitti",
+        "Multani Mitti Face Pack",
+        "Multani Mitti Powder",
+        "Natural Beauty",
+        "Natural Face Pack",
+        "Natural Skin Care",
+        "Skincare"
+      ],
+      "variants": [
+        {
+          "id": 49223142342810,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "220.00",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9153030815898,
+          "created_at": "2026-09-14T11:22:05+05:30",
+          "updated_at": "2026-11-27T23:01:47+05:30"
+        }
+      ],
+      "images": [
+        {
+          "id": 50171681013914,
+          "created_at": "2026-09-14T11:20:07+05:30",
+          "position": 1,
+          "updated_at": "2026-09-14T11:20:09+05:30",
+          "product_id": 9153030815898,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/WhatsAppImage2026-08-25at11.35.36PM.jpg?v=1789365009",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9153026457754,
+      "title": "Natural Orange Peel Face Pack – Herbal Skin Care",
+      "handle": "natural-orange-peel-face-pack-herbal-skin-care",
+      "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\"><strong>🍊 Natural Orange Peel Face Pack</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p>Give your skin the natural goodness of orange peel with our herbal Orange Peel Face Pack. A simple and refreshing addition to your natural skincare routine, perfect for those who love plant-based beauty care.</p>\n<p><strong>✨ Product Highlights</strong></p>\n<ul>\n<li>🍊 Made with orange peel goodness</li>\n<li>🌿 Natural &amp; herbal skincare</li>\n<li>✨ Ideal for a refreshing face care routine</li>\n<li>💚 Helps cleanse and refresh the skin</li>\n<li>🌱 Easy to mix and apply</li>\n<li>🌸 Perfect for DIY skincare routines</li>\n</ul>\n<p><strong>🥣 How to Use</strong><br>Take the required amount of Orange Peel Face Pack and mix with water, rose water, aloe vera gel, yogurt, or your preferred natural ingredient to make a smooth paste. Apply evenly to the face, leave for the recommended time, then rinse gently with water.</p>",
+      "published_at": "2026-09-14T11:19:20+05:30",
+      "created_at": "2026-09-14T11:19:19+05:30",
+      "updated_at": "2026-11-27T23:01:47+05:30",
+      "vendor": "EcoSathi",
+      "product_type": "",
+      "tags": [
+        "EcoSathi",
+        "Face Care",
+        "Herbal Face Pack",
+        "Herbal Powder",
+        "Herbal Skin Care",
+        "Natural Beauty",
+        "Natural Face Pack",
+        "Natural Skin Care",
+        "Orange Face Pack",
+        "Orange Peel",
+        "Orange Peel Face Pack",
+        "Orange Peel Powder",
+        "Skincare"
+      ],
+      "variants": [
+        {
+          "id": 49223137231002,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "280.00",
+          "grams": 250,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9153026457754,
+          "created_at": "2026-09-14T11:19:19+05:30",
+          "updated_at": "2026-11-27T23:01:47+05:30"
+        }
+      ],
+      "images": [
+        {
+          "id": 50175970705562,
+          "created_at": "2026-09-14T17:21:31+05:30",
+          "position": 1,
+          "updated_at": "2026-09-14T17:21:33+05:30",
+          "product_id": 9153026457754,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Orange_peel_Powder_1.png?v=1789386693",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971655834,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 2,
+          "updated_at": "2026-09-14T17:21:35+05:30",
+          "product_id": 9153026457754,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Orange_peel_Powder_4.png?v=1789386695",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971164314,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 3,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9153026457754,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Orange_peel_Powder_2.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971393690,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 4,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9153026457754,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Orange_peel_Powder_3.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9153017249946,
+      "title": "Natural Rose Face Pack – Herbal Skin Care",
+      "handle": "natural-rose-face-pack-herbal-skin-care",
+      "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\"><strong>🌹 Natural Rose Face Pack</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p>Pamper your skin with the natural goodness of rose. Our Rose Face Pack is a simple addition to your herbal skincare routine, ideal for those who prefer natural and plant-based beauty care.</p>\n<p><strong>✨ Product Highlights</strong></p>\n<ul>\n<li>🌹 Rose-based herbal face care</li>\n<li>🌿 Ideal for a natural skincare routine</li>\n<li>💧 Helps leave skin feeling fresh and soft</li>\n<li>✨ Easy to mix and apply</li>\n<li>🌱 Suitable for DIY skincare routines</li>\n</ul>\n<p><strong>🥣 How to Use</strong><br>Take the required amount of Rose Face Pack and mix with water, rose water, milk, yogurt, or another preferred natural ingredient to make a smooth paste. Apply evenly to the face, leave for the recommended time, and rinse gently with water.</p>",
+      "published_at": "2026-09-14T11:13:05+05:30",
+      "created_at": "2026-09-14T11:13:03+05:30",
+      "updated_at": "2026-11-27T23:01:47+05:30",
+      "vendor": "EcoSathi",
+      "product_type": "",
+      "tags": [
+        "EcoSathi",
+        "Face Care",
+        "Herbal Face Pack",
+        "Herbal Powder",
+        "Herbal Skin Care",
+        "Natural Beauty",
+        "Natural Face Pack",
+        "Natural Skin Care",
+        "Rose Face Care",
+        "Rose Face Pack",
+        "Rose Powder",
+        "Rose Skincare",
+        "Skincare"
+      ],
+      "variants": [
+        {
+          "id": 49223127040154,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "250.00",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9153017249946,
+          "created_at": "2026-09-14T11:13:03+05:30",
+          "updated_at": "2026-11-27T23:01:47+05:30"
+        }
+      ],
+      "images": [
+        {
+          "id": 50175971033242,
+          "created_at": "2026-09-14T17:21:32+05:30",
+          "position": 1,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9153017249946,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Rose_Powder_1.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971328154,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 2,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9153017249946,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Rose_Powder_3.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971131546,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 3,
+          "updated_at": "2026-09-14T17:21:35+05:30",
+          "product_id": 9153017249946,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Rose_Powder_2.png?v=1789386695",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175970640026,
+          "created_at": "2026-09-14T17:21:31+05:30",
+          "position": 4,
+          "updated_at": "2026-09-14T17:21:33+05:30",
+          "product_id": 9153017249946,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Rose_Powder_4.png?v=1789386693",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9153011089562,
+      "title": "Natural Ubtan Face Pack – Herbal Skin Care",
+      "handle": "natural-ubtan-face-pack-herbal-skin-care",
+      "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\"><strong>🌿 Natural Ubtan Face Pack</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p class=\"\">Give your skin the goodness of traditional ubtan with our natural herbal face pack. A simple addition to your skincare routine, made for those who prefer natural and herbal beauty care.</p>\n<p><strong>✨ Product Highlights</strong></p>\n<ul>\n<li>🌿 Natural &amp; herbal skincare</li>\n<li>✨ Ideal for a refreshing face care routine</li>\n<li>💚 Helps cleanse and nourish the skin</li>\n<li>🌱 Perfect for DIY natural skincare</li>\n<li>🌸 Easy to mix and apply</li>\n</ul>\n<p><strong>🥣 How to Use</strong><br>Take the required amount of Ubtan Face Pack and mix with water, rose water, milk, yogurt, or your preferred natural ingredient to make a smooth paste. Apply evenly to the face, leave for the recommended time, then rinse gently with water.</p>",
+      "published_at": "2026-09-14T11:08:53+05:30",
+      "created_at": "2026-09-14T11:08:51+05:30",
+      "updated_at": "2026-11-27T23:01:47+05:30",
+      "vendor": "EcoSathi",
+      "product_type": "",
+      "tags": [
+        "EcoSathi",
+        "Face Care",
+        "Face Pack",
+        "Herbal Face Pack",
+        "Herbal Powder",
+        "Herbal Skin Care",
+        "Natural Beauty",
+        "Natural Face Pack",
+        "Natural Skin Care",
+        "Skincare",
+        "Ubtan",
+        "Ubtan Face Pack",
+        "Ubtan Powder"
+      ],
+      "variants": [
+        {
+          "id": 49223118586010,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "250.00",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9153011089562,
+          "created_at": "2026-09-14T11:08:52+05:30",
+          "updated_at": "2026-11-27T23:01:47+05:30"
+        }
+      ],
+      "images": [
+        {
+          "id": 50175970607258,
+          "created_at": "2026-09-14T17:21:31+05:30",
+          "position": 1,
+          "updated_at": "2026-09-14T17:21:33+05:30",
+          "product_id": 9153011089562,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Ubtan_Power_2.png?v=1789386693",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971295386,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 2,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9153011089562,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Ubtan_Power_3.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971754138,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 3,
+          "updated_at": "2026-09-14T17:21:35+05:30",
+          "product_id": 9153011089562,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Ubtan_Power_4.png?v=1789386695",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971229850,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 4,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9153011089562,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Ubtan_Power_1.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9152999719066,
+      "title": "🌿 3 in 1 Herbal Hair Care Powder – Amla, Shikakai & Reetha",
+      "handle": "🌿-3-in-1-herbal-hair-care-powder-amla-shikakai-reetha",
+      "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\">Give your hair the goodness of three traditional Ayurvedic herbs in one convenient powder. <strong>Amla, Shikakai and Reetha</strong> have been traditionally used in natural hair care routines to cleanse, nourish and maintain healthy-looking hair.<span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p><strong>✨ 3 Powerful Herbs in 1</strong></p>\n<ul>\n<li>🍃 <strong>Amla</strong> – Traditionally valued for nourishing hair and supporting healthy-looking hair.</li>\n<li>🌿 <strong>Shikakai</strong> – Traditionally used as a natural hair cleanser and for gentle hair care.</li>\n<li>🌱 <strong>Reetha</strong> – Traditionally used as a natural cleansing herb for hair.</li>\n</ul>\n<p><strong>💚 Why Choose Our 3 in 1 Powder?</strong></p>\n<ul>\n<li>3 traditional herbs in one blend</li>\n<li>Ideal for natural &amp; herbal hair care</li>\n<li>Perfect for DIY hair packs</li>\n<li>Easy and convenient to use</li>\n<li>A simple alternative for a natural hair care routine</li>\n</ul>\n<p><strong>🥣 How to Use:</strong><br>Mix the required amount of powder with water to make a smooth paste. Apply to the hair and scalp, leave for the recommended time, and rinse thoroughly.</p>",
+      "published_at": "2026-09-14T11:01:35+05:30",
+      "created_at": "2026-09-14T11:01:34+05:30",
+      "updated_at": "2026-11-27T23:01:47+05:30",
+      "vendor": "EcoSathi",
+      "product_type": "",
+      "tags": [
+        "3 in 1 Hair Powder",
+        "Amla",
+        "Amla Shikakai Reetha",
+        "Ayurvedic Hair Care",
+        "EcoSathi",
+        "Hair Care",
+        "Hair Pack",
+        "Hair Powder",
+        "Herbal Hair Care",
+        "Herbal Hair Powder",
+        "Natural Hair Care",
+        "Natural Hair Pack",
+        "Reetha",
+        "Shikakai"
+      ],
+      "variants": [
+        {
+          "id": 49223104266394,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "250.00",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9152999719066,
+          "created_at": "2026-09-14T11:01:34+05:30",
+          "updated_at": "2026-11-27T23:01:47+05:30"
+        }
+      ],
+      "images": [
+        {
+          "id": 50175968968858,
+          "created_at": "2026-09-14T17:21:23+05:30",
+          "position": 1,
+          "updated_at": "2026-09-14T17:21:25+05:30",
+          "product_id": 9152999719066,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_3_in_1_Powder_1.png?v=1789386685",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175970738330,
+          "created_at": "2026-09-14T17:21:32+05:30",
+          "position": 2,
+          "updated_at": "2026-09-14T17:21:33+05:30",
+          "product_id": 9152999719066,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_3_in_1_Powder_4.png?v=1789386693",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971000474,
+          "created_at": "2026-09-14T17:21:32+05:30",
+          "position": 3,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9152999719066,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_3_in_1_Powder_2.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971197082,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 4,
+          "updated_at": "2026-09-14T17:21:35+05:30",
+          "product_id": 9152999719066,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_3_in_1_Powder_3.png?v=1789386695",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9152984481946,
+      "title": "Pure Bhringraj Powder – Natural Hair Care",
+      "handle": "pure-bhringraj-powder-natural-hair-care",
+      "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\"><strong>🌿 Pure Bhringraj Powder for Natural Hair Care</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p>Bhringraj, traditionally used in Ayurvedic hair care, is a simple and natural addition to your regular hair care routine. Use it to prepare nourishing DIY hair packs at home.</p>\n<p><strong>✨ Product Highlights</strong></p>\n<ul>\n<li>🌿 Made from Bhringraj leaves</li>\n<li>💚 Ideal for natural hair care routines</li>\n<li>🌱 Suitable for DIY hair packs</li>\n<li>✨ Easy to mix and use</li>\n<li>🌿 Traditionally valued in Ayurvedic hair care</li>\n</ul>\n<p><strong>🥣 How to Use</strong><br>Mix the required amount of Bhringraj Powder with water, aloe vera gel, yogurt, or another preferred natural ingredient to make a smooth paste. Apply to the hair and scalp as directed, leave for the recommended time, and rinse thoroughly.</p>",
+      "published_at": "2026-09-14T10:51:33+05:30",
+      "created_at": "2026-09-14T10:51:32+05:30",
+      "updated_at": "2026-11-27T23:01:47+05:30",
+      "vendor": "EcoSathi",
+      "product_type": "",
+      "tags": [
+        "Ayurvedic Hair Care",
+        "Bhringraj",
+        "Bhringraj Powder",
+        "EcoSathi",
+        "Hair Care",
+        "Hair Pack",
+        "Herbal Hair Care",
+        "Herbal Powder",
+        "Natural Beauty",
+        "Natural Hair Care"
+      ],
+      "variants": [
+        {
+          "id": 49223085654170,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "250.00",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9152984481946,
+          "created_at": "2026-09-14T10:51:32+05:30",
+          "updated_at": "2026-11-27T23:01:47+05:30"
+        }
+      ],
+      "images": [
+        {
+          "id": 50175969984666,
+          "created_at": "2026-09-14T17:21:29+05:30",
+          "position": 1,
+          "updated_at": "2026-09-14T17:21:30+05:30",
+          "product_id": 9152984481946,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Bhringraj_Powder_4.png?v=1789386690",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971262618,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 2,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9152984481946,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Bhringraj_Powder_2.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971066010,
+          "created_at": "2026-09-14T17:21:32+05:30",
+          "position": 3,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9152984481946,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Bhringraj_Powder_1.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175970672794,
+          "created_at": "2026-09-14T17:21:31+05:30",
+          "position": 4,
+          "updated_at": "2026-09-14T17:21:33+05:30",
+          "product_id": 9152984481946,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Bhringraj_Powder_3.png?v=1789386693",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9119417172122,
+      "title": "Pure Hibiscus Powder – Natural Hair Care",
+      "handle": "pure-hibiscus-powder-natural-hair-care",
+      "body_html": "<p class=\"PDq2pG_selectionAnchorContainer\">🌺 <strong>Pure Hibiscus Powder for Natural Hair Care</strong><span class=\"PDq2pG_selectionAnchor\"></span></p>\n<p>Give your hair the natural goodness of hibiscus. Our finely powdered hibiscus is a simple, plant-based addition to your hair care routine.</p>\n<p><strong>Benefits:</strong><br>• Helps support healthy-looking hair<br>• Helps nourish the scalp and hair<br>• Supports soft and shiny-looking hair<br>• Ideal for natural DIY hair packs<br>• Suitable for regular hair care routines</p>\n<p><strong>How to Use:</strong><br>Mix the required amount of hibiscus powder with water, aloe vera gel, yogurt, or your preferred natural ingredient to make a smooth hair pack. Apply to hair and scalp, leave for 20–30 minutes, then rinse thoroughly.</p>\n<p><strong>Ingredients:</strong> 100% Hibiscus Powder<br><strong>Form:</strong> Fine Powder<br><strong>For:</strong> Hair Care</p>\n<p>🌿 <strong>Natural • Simple • Plant-Based</strong></p>",
+      "published_at": "2026-08-25T23:47:56+05:30",
+      "created_at": "2026-08-25T23:47:53+05:30",
+      "updated_at": "2026-11-27T23:01:47+05:30",
+      "vendor": "EcoSathi",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 49121648181402,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "250.00",
+          "grams": 200,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 9119417172122,
+          "created_at": "2026-08-25T23:47:54+05:30",
+          "updated_at": "2026-11-27T23:01:47+05:30"
+        }
+      ],
+      "images": [
+        {
+          "id": 50175969951898,
+          "created_at": "2026-09-14T17:21:29+05:30",
+          "position": 1,
+          "updated_at": "2026-09-14T17:21:30+05:30",
+          "product_id": 9119417172122,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Hibiscus_Powder_1.png?v=1789386690",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971360922,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 2,
+          "updated_at": "2026-09-14T17:21:35+05:30",
+          "product_id": 9119417172122,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Hibiscus_Powder_2.png?v=1789386695",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175970967706,
+          "created_at": "2026-09-14T17:21:32+05:30",
+          "position": 3,
+          "updated_at": "2026-09-14T17:21:34+05:30",
+          "product_id": 9119417172122,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Hibiscus_Powder_4.png?v=1789386694",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "id": 50175971721370,
+          "created_at": "2026-09-14T17:21:33+05:30",
+          "position": 4,
+          "updated_at": "2026-09-14T17:21:35+05:30",
+          "product_id": 9119417172122,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0769/7966/7098/files/Ecosathi_Hibiscus_Powder_3.png?v=1789386695",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    }
+  ]
+}

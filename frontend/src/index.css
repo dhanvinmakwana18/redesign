@@ -1,0 +1,233 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-forest-deep: #1B3B2B;
+  --color-forest: #2D5A27;
+  --color-forest-light: #5B8A56;
+  --color-earth: #9A5B34;
+  --color-ivory: #FAF8F3;
+  --color-ivory-deep: #F2E9DE;
+  --color-text: #2D2D2D;
+  --color-text-muted: #6B6B6B;
+  --color-white: #FFFFFF;
+  --color-border: #DFDFDF;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #2D2D2D;
+  background-color: #FAF8F3;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #2D2D2D;
+}
+
+h1 {
+  font-size: clamp(3rem, 5vw, 3.75rem);
+  font-family: var(--font-serif);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-family: var(--font-serif);
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-family: var(--font-serif);
+}
+
+.display-serif {
+  font-family: var(--font-serif);
+}
+
+p {
+  margin: 0 0 1rem 0;
+  line-height: 1.6;
+  color: #2D2D2D;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+ul, ol {
+  margin: 0 0 1rem 1.5rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input, textarea, select, button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1B3B2B;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  color: #6B6B6B;
+  max-width: 448px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.btn-forest {
+  background-color: #1B3B2B;
+  color: #FFFFFF;
+  padding: 0.875rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 0.2s;
+  border: none;
+  font-family: inherit;
+}
+
+.btn-forest:hover {
+  background-color: #9A5B34;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #1B3B2B;
+  border: 2px solid #1B3B2B;
+  padding: 0.875rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.btn-outline:hover {
+  background-color: #1B3B2B;
+  color: #FFFFFF;
+}
+
+.collection-card {
+  background-color: #FFFFFF;
+  border: none;
+  border-radius: 0.5rem;
+  overflow-hidden: hidden;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: block;
+}
+
+.collection-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.product-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DFDFDF;
+  border-radius: 0.5rem;
+  overflow-hidden: hidden;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: block;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #DFDFDF;
+  background-color: #FFFFFF;
+  color: #2D2D2D;
+  font-family: inherit;
+  font-size: 0.875rem;
+}
+
+.input-field:focus {
+  outline: none;
+  outline-width: 2px;
+  outline-color: #5B8A56;
+  border-color: transparent;
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1B3B2B;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-family: var(--font-serif);
+}
+
+.section-subheading {
+  font-size: 1.125rem;
+  color: #6B6B6B;
+  max-width: 448px;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.nav-link {
+  color: #2D2D2D;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  font-family: var(--font-sans);
+}
+
+.nav-link:hover {
+  color: #1B3B2B;
+}
+
+.nav-link.active {
+  color: #1B3B2B;
+}
